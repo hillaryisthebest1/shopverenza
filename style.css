@@ -1,0 +1,321 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #1b120d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}    
+nav {
+   display: flex;
+   justify-content: space-between;
+    align-items: center;
+    
+    width: 90%;
+    margin: 25px auto;
+
+    padding: 18px 35px;
+
+    background: rgba(42, 27, 20, 0.85);
+
+    border: 1px solid #d4af37;
+
+    border-radius: 18px;
+
+    box-shadow: 0 0 18px rgba(212, 175, 55, 0.25);
+}
+.logo-image {
+    width: 120px; 
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.nav-links a {
+    color: #d4af37;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+.nav-links a{
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #ffd700;
+
+    text-shadow:0, 0, 10px rgba(255, 215, 0, 0.8)
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+}
+.hero-context{
+    max-width: 500px;
+}
+.hero-context h1 {
+    font-size: 64px;
+    color: white;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+.hero-context h1 span {
+    color: #d4af37;
+}
+.brand-name {
+    color: #d4af37;
+    letter-spacing: 5px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+.hero-image img {
+    width: 340px;
+    height: 500px;
+    object-fit: cover;
+
+    border-radius: 25px;
+
+    box-shadow: 0 15px 35px rgba(212, 175, 55, 0.25);
+
+    transition: .4s ease;
+}
+.hero-image img:hover {
+transform: translateY(-8px);
+}
+.hero-btn{
+    margin-top: 35px;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #d4af37, #f2c94c);
+    color: #2a1b14;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
+}
+.hero-btn:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 0 35px rgba(212, 175, 55, .65);
+}  
+.hero-btn:active{
+    transform: scale(.97);
+}
+.about{
+    text-align:center;
+    padding:100px 10%;
+}
+
+.about h2{
+    color:#D4AF37;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about p{
+    color:#ddd;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+.fragrances{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.fragrances h2{
+    color:#D4AF37;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.fragrance-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.fragrance-card{
+    background:#2A1B14;
+    padding:30px;
+    border-radius:20px;
+    border:1px solid rgba(212,175,55,.2);
+    transition:.3s;
+}
+
+.fragrance-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(212,175,55,.25);
+}
+
+.fragrance-card h3{
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+.fragrance-card p{
+    color:#ddd;
+    margin-bottom:20px;
+}
+
+.fragrance-card h4{
+    color:white;
+    margin-bottom:20px;
+}
+
+.fragrance-card button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#D4AF37;
+    color:#2A1B14;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.fragrance-card button:hover{
+    background:#f2c94c;
+}
+.features{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.features h2{
+    color:#D4AF37;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.feature-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.feature-box{
+    background:#2A1B14;
+    border:1px solid rgba(212,175,55,.2);
+    border-radius:20px;
+    padding:30px;
+    transition:.3s;
+}
+
+.feature-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(212,175,55,.25);
+}
+
+.feature-box h3{
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+.feature-box p{
+    color:#ddd;
+    line-height:1.7;
+}
+footer{
+    text-align:center;
+    padding:60px 20px;
+    background:#1A120E;
+    margin-top:80px;
+}
+
+footer h2{
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+.copyright{
+    font: size 19px;
+    opacity:.7;
+}
+.hero,
+.about,
+.fragrances,
+.features,
+footer {
+    animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+    body{
+    background-color:#1b120d;
+
+    background-image:
+        radial-gradient(circle at 20% 20%, rgba(212,175,55,.08) 2px, transparent 2px),
+        radial-gradient(circle at 80% 60%, rgba(212,175,55,.05) 1.5px, transparent 1.5px);
+
+    background-size:140px 140px;
+}
+@keyframes glitter{
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-120px);
+    }
+}
+@media (max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding:80px 8%;
+    }
+
+    .hero-content{
+        max-width:100%;
+    }
+
+    .hero-text h1{
+        font-size:48px;
+    }
+
+    .hero-image img{
+        width:280px;
+        height:auto;
+        margin-top:40px;
+    }
+
+    .fragrance-container,
+    .feature-container{
+        grid-template-columns:1fr;
+    }
+
+}
